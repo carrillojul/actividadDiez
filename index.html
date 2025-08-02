@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Urbano Hogar - Arrendamientos</title>
+  <link rel="stylesheet" href="../CSS/Estilos-Propiedades.css">
+  <link rel="icon" href="../IMG/Logo.png">
+</head>
+<body>
+<div class="Contenedor">
+  <header>
+      <div class="logo">
+        <img src="../IMG/Logo 2.png" alt="Logo Urbano Hogar">
+      </div>
+      <div class="titulo">
+        <h1>Urbano Hogar</h1>
+        <h2>Tu aliado en arrendamientos inmobiliarios</h2>
+      </div>
+ 
+    <nav>
+      <ul>
+        <li><a href="../HTML/index.html">Inicio</a></li>
+        <li><a href="../HTML/Inmuebles.html">Inmuebles</a></li>
+        <li><a href="../HTML/Propietarios.html">Propietarios</a></li>
+        <li><a href="../HTML/contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section class="bienvenida">
+      <div class="slider-container">
+        <div class="slider">
+          <div class="slide">
+            <div class="texto">
+              <h2>Gestión Eficiente</h2>
+              <p>Control total de arriendos y pagos en un solo lugar.</p>
+            </div>
+            <div class="imagen">
+              <img src="../IMG/Slide-1.png" alt="Gestión inmobiliaria">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="texto">
+              <h2>Inmuebles Modernos</h2>
+              <p>Conoce nuestras propiedades disponibles en Medellín.</p>
+            </div>
+            <div class="imagen">
+              <img src="../IMG/Slide-2.png" alt="Inmueble moderno">
+            </div>
+          </div>
+          <div class="slide">
+            <div class="texto">
+              <h2>Conexión Propietario-Inquilino</h2>
+              <p>Agilizamos la comunicación y mantenimientos.</p>
+            </div>
+            <div class="imagen">
+              <img src="../IMG/Slide-3.png" alt="Relación propietario inquilino">
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slider-controls">
+        <button id="prev">&#10094;</button>
+        <button id="next">&#10095;</button>
+      </div>
+    </section>
+
+<section class="porque-elegirnos">
+  <h2>¿Por Qué Elegir Urbano Hogar?</h2>
+
+  <div class="fila">
+    <div class="texto">
+      <h3>Confianza</h3>
+      <p>Más de 10 años facilitando relaciones justas y seguras entre propietarios e inquilinos.</p>
+    </div>
+    <div class="imagen">
+      <img src="../IMG/Confianza.png" alt="Confianza">
+    </div>
+  </div>
+
+  <div class="fila inversa">
+    <div class="texto">
+      <h3>Gestión Integral</h3>
+      <p>Nos encargamos del proceso completo de arriendo, para que tú no te preocupes por nada.</p>
+    </div>
+    <div class="imagen">
+      <img src="../IMG/Gestion-integral.png" alt="Gestión">
+    </div>
+  </div>
+
+  <div class="fila">
+    <div class="texto">
+      <h3>Soporte Personalizado</h3>
+      <p>Atención rápida y efectiva ante cualquier duda o inconveniente.</p>
+    </div>
+    <div class="imagen">
+      <img src="../IMG/Soprte.png" alt="Soporte">
+    </div>
+  </div>
+</section>
+
+
+    <section class="servicios">
+      <h2>Nuestros Servicios</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Contratos</h3>
+          <img src="../IMG/Contratos.png" alt="Contrato">
+          <p>Formalización clara y segura de arrendamientos.</p>
+        </div>
+        <div class="card">
+          <h3>Pagos</h3>
+          <img src="../IMG/Pagos.png" alt="Pagos">
+          <p>Registro automático y seguimiento en línea.</p>
+        </div>
+        <div class="card">
+          <h3>Tipos de Propiedad</h3>
+          <img src="../IMG/Tipos.png" alt="Tipos de Propiedad">
+          <p>Administración de servicios por inmueble.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Urbano Hogar. Todos los derechos reservados.</p>
+  </footer>
+
+  <script>
+    const slider = document.querySelector('.slider');
+    const slides = document.querySelectorAll('.slide');
+    const nextBtn = document.getElementById('next');
+    const prevBtn = document.getElementById('prev');
+    let index = 0;
+
+    nextBtn.addEventListener('click', () => {
+      index = (index + 1) % slides.length;
+      updateSlider();
+    });
+
+    prevBtn.addEventListener('click', () => {
+      index = (index - 1 + slides.length) % slides.length;
+      updateSlider();
+    });
+
+    function updateSlider() {
+      slider.style.transform = `translateX(-${index * 100}%)`;
+    }
+  </script>
+</body>
+</html>
+
